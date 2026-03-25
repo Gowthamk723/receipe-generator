@@ -1,0 +1,33 @@
+.favorites-container {
+  margin-top: 40px;
+}
+
+.favorite-card {
+  background: #fff3e0;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.no-favorites {
+  text-align: center;
+  color: #777;
+  margin-top: 30px;
+}
+/* Tablet */
+@media (max-width: 900px) {
+  .favorite-card {
+    padding: 10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .favorites-container h2 {
+    font-size: 18px;
+  }
+
+  .favorite-card {
+    font-size: 14px;
+  }
+}
